@@ -1,0 +1,63 @@
+{
+  "longitude": -119.792453,
+  "input_id": "95db94fe-7787-4a4c-b249-e8fcf1eeb2c0",
+  "link": "https://www.google.com/maps/place/Fresno+Roof+Company/data=!4m7!3m6!1s0x26819bd74af16a1:0xdd1efd0a812fbfe7!8m2!3d36.786849!4d-119.792453!16s%2Fg%2F11y46q_5mv!19sChIJoRavdL0ZaAIR578vgQr9Ht0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "15933450753242284007",
+  "title": "Fresno Roof Company",
+  "categories": [
+    "Roofing contractor",
+    "Service establishment"
+  ],
+  "category": "Roofing contractor",
+  "address": "",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 566-0525",
+  "plus_code": "",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.786849,
+  "longtitude": -119.792453,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whn8Ga6xKM1EA1sk_7URn-4KcqfsmkveiMP1tsEjZIm5PIoimWPYPWClOnmVB0xTqr1Go3t9JuLLJ1cC2Y_k8xZ3RvufXqwkj_Y6UTXMN7LDsrkmZ6-gF5JY6NXfmZmK2M3Ad3pxA=w408-h544-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x26819bd74af16a1:0xdd1efd0a812fbfe7",
+  "street_view_url": "",
+  "place_id": "ChIJoRavdL0ZaAIR578vgQr9Ht0",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "105455453650175699444",
+    "name": "Fresno Roof Company (Owner)",
+    "link": "https://www.google.com/maps/contrib/105455453650175699444"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "",
+    "city": "",
+    "postal_code": "",
+    "state": "",
+    "country": ""
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
