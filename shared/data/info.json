@@ -59,5 +59,6 @@
   "about": null,
   "user_reviews": [],
   "user_reviews_extended": null,
-  "emails": null
+  "emails": null,
+  "site_kind": "none"
 }
